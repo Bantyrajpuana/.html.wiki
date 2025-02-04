@@ -16,6 +16,7 @@ the external .CSS file should not contain any HTML tags <br>
     color: red;  
   } `
 
+
 2)  **internal CSS** (in head section)- an internal style sheet may be used if one single HTML page has a unique style. <br>
     it is defined inside the <style> element, inside the head section. <br>
 ` <style>
@@ -31,3 +32,25 @@ comment are used to explain the code and may help when you edit the source code 
 CSS comment is placed inside the <style> element and start with /* and end with */  .
 
 ## CSS color - 1) background color 2) text color 3) border color
+
+
+Css background - 
+its properties are used to add background effect for element.
+
+* background-color : red;
+* background-image : url("img_tree");
+* background-repeat : repeat-x (set horizontally)  or  repeat-y (set vertically)  or no-repeat ;
+* background-attachment : fixed or scroll
+* background-position : right-top(your choice)
+* background : #ffffff url("img_tree") no_repeat right_top;
+* background-size : the size of background image
+* background-clip : the painting area of the background
+* background-origin : where the BG image is positioned..
+
+CSS border- 
+the css border properties allow you to specicify the style,width and color of an element border.
+border style - 
+dotted,dashed,solid ,double,none,hidden,
+ define a 3d border,the effect depend on the border color-value . === groove,inset, outset,ridge  .
+
+CSS border width -- 
