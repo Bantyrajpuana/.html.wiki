@@ -53,4 +53,13 @@ border style -
 dotted,dashed,solid ,double,none,hidden,
  define a 3d border,the effect depend on the border color-value . === groove,inset, outset,ridge  .
 
-CSS border width -- 
+CSS border width -- property specifies the width of the four border... 
+the width can be set as a specific size(in px,pt,cm,em etc.) or by using one of the three pre-defined values thin , medium or thick .
+specific side width -- border - width property can have from one to four values ( for the top border , right border , bottom border , and left border . 
+
+border-color  --
+* name - specify a color name like "red" .
+* HEX - specify a HEX value like "#ffffff"
+* rgb - like "rgb(255,6,7)"
+* hsl  - like 'hsl(0,11%,100%)
+* transparent
