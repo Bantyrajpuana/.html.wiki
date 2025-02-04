@@ -1,4 +1,10 @@
 # CSS -  stand for cascading style sheet.
+CSS described how HTML element are to be displayed on screen ,paper or in other media.  
+it saves a lot of work. it can control the layout of multiple web pages all at once.  
+external style-sheet are stored in CSS file.  
+`h1 /* selector  */{
+/* property:value; */ color:red  /*declaration*/;`
+
 three ways to insert CSS -<br>
  1) **external sheet** (in head section)- with an external sheet , you can change the look of entire website by changing just one file. <br>
 each HTML page must include a reference to the external style sheet file inside the <link> element. inside the head section. <br>
