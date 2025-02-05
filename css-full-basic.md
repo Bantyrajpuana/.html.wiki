@@ -75,4 +75,4 @@ border:width style color;
 border-radius: 5px;
 
 margin - it are used to create space around element outside of any defined border.
-  you have full control over the margin
+  you have full control over the margin.properties for setting the margin for each side of an element (top ,right ,bottom,left)
