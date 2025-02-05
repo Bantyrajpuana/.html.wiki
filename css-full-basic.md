@@ -63,3 +63,16 @@ border-color  --
 * rgb - like "rgb(255,6,7)"
 * hsl  - like 'hsl(0,11%,100%)
 * transparent
+
+ border indivividual sides -- 
+border-top-style : dotted;
+border-right-style : dashed;
+border-bottom-style : solid;
+border-left-style : double;
+
+css rounded border (border- radius).  -
+border:width style color;
+border-radius: 5px;
+
+margin - it are used to create space around element outside of any defined border.
+  you have full control over the margin
